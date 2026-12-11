@@ -1,0 +1,5 @@
+{
+  "python.defaultInterpreterPath": "/home/pooya/miniforge3/envs/bioinfo/bin/python",
+  "python.terminal.activateEnvironment": true,
+  "terminal.integrated.defaultProfile.linux": "bash"
+}
